@@ -9,7 +9,7 @@
                 "type": "block"
             },
             "condition": {
-                "urlFilter": "||googleads.g.doubleclick.net^",
+                "urlFilter": "*://googleads.g.doubleclick.net/*",
                 "resourceTypes": [
                     "script",
                     "image",
@@ -26,7 +26,7 @@
                 "type": "block"
             },
             "condition": {
-                "urlFilter": "||static.doubleclick.net^",
+                "urlFilter": "*://static.doubleclick.net/*",
                 "resourceTypes": [
                     "script",
                     "image",
@@ -43,7 +43,7 @@
                 "type": "block"
             },
             "condition": {
-                "urlFilter": "||adservice.google.com^",
+                "urlFilter": "*://adservice.google.com/*",
                 "resourceTypes": [
                     "script",
                     "image",
@@ -59,7 +59,7 @@
                 "type": "block"
             },
             "condition": {
-                "urlFilter": "||pagead2.googlesyndication.com^",
+                "urlFilter": "*://pagead2.googlesyndication.com/*",
                 "resourceTypes": [
                     "script",
                     "image",
@@ -76,7 +76,7 @@
                 "type": "block"
             },
             "condition": {
-                "urlFilter": "||www.youtube.com/pagead/",
+                "urlFilter": "*://www.youtube.com/pagead/*",
                 "resourceTypes": [
                     "xmlhttprequest",
                     "image",
@@ -91,7 +91,7 @@
                 "type": "block"
             },
             "condition": {
-                "urlFilter": "||www.youtube.com/api/stats/ads",
+                "urlFilter": "*://www.youtube.com/api/stats/ads*",
                 "resourceTypes": [
                     "xmlhttprequest",
                     "image"
@@ -105,7 +105,7 @@
                 "type": "block"
             },
             "condition": {
-                "urlFilter": "||www.youtube.com/ptracking",
+                "urlFilter": "*://www.youtube.com/ptracking*",
                 "resourceTypes": [
                     "xmlhttprequest",
                     "image"
@@ -119,7 +119,7 @@
                 "type": "block"
             },
             "condition": {
-                "urlFilter": "||tpc.googlesyndication.com^",
+                "urlFilter": "*://tpc.googlesyndication.com/*",
                 "resourceTypes": [
                     "script",
                     "image",
