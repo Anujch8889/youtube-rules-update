@@ -1,0 +1,163 @@
+{
+    "version": 1,
+    "lastUpdated": "2026-02-11",
+    "networkRules": [
+        {
+            "id": 1001,
+            "priority": 200,
+            "action": {
+                "type": "block"
+            },
+            "condition": {
+                "urlFilter": "||googleads.g.doubleclick.net^",
+                "resourceTypes": [
+                    "script",
+                    "image",
+                    "xmlhttprequest",
+                    "sub_frame",
+                    "media"
+                ]
+            }
+        },
+        {
+            "id": 1002,
+            "priority": 200,
+            "action": {
+                "type": "block"
+            },
+            "condition": {
+                "urlFilter": "||static.doubleclick.net^",
+                "resourceTypes": [
+                    "script",
+                    "image",
+                    "xmlhttprequest",
+                    "sub_frame",
+                    "media"
+                ]
+            }
+        },
+        {
+            "id": 1003,
+            "priority": 200,
+            "action": {
+                "type": "block"
+            },
+            "condition": {
+                "urlFilter": "||adservice.google.com^",
+                "resourceTypes": [
+                    "script",
+                    "image",
+                    "xmlhttprequest",
+                    "sub_frame"
+                ]
+            }
+        },
+        {
+            "id": 1004,
+            "priority": 200,
+            "action": {
+                "type": "block"
+            },
+            "condition": {
+                "urlFilter": "||pagead2.googlesyndication.com^",
+                "resourceTypes": [
+                    "script",
+                    "image",
+                    "xmlhttprequest",
+                    "sub_frame",
+                    "media"
+                ]
+            }
+        },
+        {
+            "id": 1005,
+            "priority": 200,
+            "action": {
+                "type": "block"
+            },
+            "condition": {
+                "urlFilter": "||www.youtube.com/pagead/",
+                "resourceTypes": [
+                    "xmlhttprequest",
+                    "image",
+                    "script"
+                ]
+            }
+        },
+        {
+            "id": 1006,
+            "priority": 200,
+            "action": {
+                "type": "block"
+            },
+            "condition": {
+                "urlFilter": "||www.youtube.com/api/stats/ads",
+                "resourceTypes": [
+                    "xmlhttprequest",
+                    "image"
+                ]
+            }
+        },
+        {
+            "id": 1007,
+            "priority": 200,
+            "action": {
+                "type": "block"
+            },
+            "condition": {
+                "urlFilter": "||www.youtube.com/ptracking",
+                "resourceTypes": [
+                    "xmlhttprequest",
+                    "image"
+                ]
+            }
+        },
+        {
+            "id": 1008,
+            "priority": 200,
+            "action": {
+                "type": "block"
+            },
+            "condition": {
+                "urlFilter": "||tpc.googlesyndication.com^",
+                "resourceTypes": [
+                    "script",
+                    "image",
+                    "xmlhttprequest",
+                    "sub_frame"
+                ]
+            }
+        }
+    ],
+    "adPlayerKeys": [
+        "adPlacements",
+        "playerAds",
+        "adSlots",
+        "adBreakHeartbeatParams",
+        "adBreakParams",
+        "adBreakStatusParams"
+    ],
+    "skipSelectors": [
+        ".ytp-ad-skip-button",
+        ".ytp-ad-skip-button-modern",
+        ".ytp-skip-ad-button",
+        ".videoAdUiSkipButton",
+        "button.ytp-ad-skip-button-modern",
+        ".ytp-ad-skip-button-slot button",
+        ".ytp-ad-skip-button-slot .ytp-ad-skip-button",
+        "[id^=\"skip-button\"]",
+        ".ytp-ad-skip-button-container button"
+    ],
+    "adContainerSelectors": [
+        "ytd-ad-slot-renderer",
+        "ytd-in-feed-ad-layout-renderer",
+        "ytd-banner-promo-renderer",
+        "ytd-promoted-sparkles-web-renderer",
+        "#player-ads",
+        ".ad-container",
+        "ytd-display-ad-renderer",
+        "ytd-compact-promoted-video-renderer",
+        "ytd-promoted-video-renderer",
+        "#masthead-ad"
+    ]
+}
